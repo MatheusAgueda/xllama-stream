@@ -201,7 +201,7 @@ jobs:
         with:
           name: xllama-cli-linux
           path: build/linux-test/bin/xllama-cli
-          retention-days: 14
+          retention-days: 3
 
   # ASan build — optional, triggered manually (workflow_dispatch). Catches memory
   # errors that normal builds miss. Uses the linux-asan preset (Debug + ASan +
