@@ -84,7 +84,7 @@ jobs:
             uwp/AppPackages/**/*.msix
             uwp/AppPackages/**/*.appx
             uwp/xllama-test.cer
-          retention-days: 14
+          retention-days: 3
 
       # The DLL itself, so a console-validated build can be dropped into
       # vendor/onnxruntime-genai-patched/win-x64/ (gitignored) or attached to a
